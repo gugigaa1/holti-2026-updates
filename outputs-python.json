@@ -1,14 +1,14 @@
 {
   "format": "holti-python-v1",
   "variant": "outputs",
-  "version": "2026.12.02.7",
-  "package_url": "https://github.com/gugigaa1/holti-2026-updates/releases/download/python-v2026.12.02.7/update_package_outputs.zip",
-  "package_sha256": "2ce10fc52de4de2dc4099f831834695e419765f0a5b167ada1c02ff3d8e45684",
+  "version": "2026.12.04.1",
+  "package_url": "https://github.com/gugigaa1/holti-2026-updates/releases/download/python-v2026.12.04.1/update_package_outputs.zip",
+  "package_sha256": "9e7603536acd5c25ff4a1683a1c3d0898f83321b8ff0777f996f251399bb8a7b",
   "files": [
     {
       "path": "game_assistant.py",
-      "sha256": "eae18cbfbc94142b6363988491f1ee95704ab500656559448613065a83ae56ae",
-      "size": 716840
+      "sha256": "4a9a8aa2fb82b2e89e43bc7eea0a2d636baf020a35398953ffb763108ca2583a",
+      "size": 725206
     },
     {
       "path": "simple_assistant.py",
@@ -112,8 +112,8 @@
     },
     {
       "path": "README_game_assistant.md",
-      "sha256": "d3586c7a6d81de38d1c1bcd25b21cab5a4ac61bfa3ec33cb1cc62c7d0c47ee36",
-      "size": 98580
+      "sha256": "a241607fada1b5a4b5bbf5652ecb8d2d3f971080562865d5dde81dd2c146252a",
+      "size": 99902
     },
     {
       "path": "README_ATUALIZADOR.md",
