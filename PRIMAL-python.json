@@ -1,14 +1,14 @@
 {
   "format": "holti-python-v1",
   "variant": "PRIMAL",
-  "version": "2026.12.16.1",
-  "package_url": "https://github.com/gugigaa1/holti-2026-updates/releases/download/python-v2026.12.16.1/update_package_PRIMAL.zip",
-  "package_sha256": "1c5b5c2d63862ad4a036053469c2a364f3a38953e0be57dccaa70d002f93609f",
+  "version": "2026.12.16.2",
+  "package_url": "https://github.com/gugigaa1/holti-2026-updates/releases/download/python-v2026.12.16.2/update_package_PRIMAL.zip",
+  "package_sha256": "da2e0f75e2ab5f3dfddee55bf4659c9ba42c6daf6c143b1d61d6e7a38a7190e4",
   "files": [
     {
       "path": "primal_rotation.py",
-      "sha256": "40218f59e989760380608e68efb903797d796024740395ce11d45a437532d647",
-      "size": 67777
+      "sha256": "5ec55758823e2d14d920e4949c18621ca5a878f4e3da0c93ed46589402c513f4",
+      "size": 69561
     },
     {
       "path": "primal_corpse.py",
@@ -17,8 +17,8 @@
     },
     {
       "path": "game_assistant.py",
-      "sha256": "5a44d8e5ed21e81ae11716e6879b94a3a610d6c710c5a3588692ef4c51a8c18a",
-      "size": 712771
+      "sha256": "7e3642fc9f3e95ba166428a86316d81b29d94d478c88c9dc9406923953f09341",
+      "size": 711942
     },
     {
       "path": "simple_assistant.py",
@@ -122,8 +122,8 @@
     },
     {
       "path": "README_game_assistant.md",
-      "sha256": "6d3bfa2ea461f684056dccd339dc49d45f1866f48ae53c8653d406ddd4803704",
-      "size": 113520
+      "sha256": "f3a1c3ebc43269661f61a16bc311b8c50eea9e0233dbb477db86eccd9e4b0959",
+      "size": 113906
     },
     {
       "path": "README_ATUALIZADOR.md",
